@@ -251,8 +251,12 @@ public:
                 current->next = ptr2;
                 ptr2 = ptr2->next;
             }
+
+            
             current = current->next;
         }
+
+
   
         
         // Attach remaining nodes
