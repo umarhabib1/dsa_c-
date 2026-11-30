@@ -221,10 +221,19 @@ public:
 
   /*void mergeSorted(list &other)
     {
+        // Prevent merging a list with itself.
+         if (this == &other)
+        {
+            return;
+        }
+
+        // Case 1: Second list is empty.
         if (other.head == nullptr)
         {
             return;
         }
+
+        // Case 2: First list is empty.
         if (head == nullptr)
         {
             head = other.head;
@@ -251,36 +260,28 @@ public:
                 current->next = ptr2;
                 ptr2 = ptr2->next;
             }
-
-            
             current = current->next;
         }
-
-
-  
-        
+      
         // Attach remaining nodes
         if (ptr1 != nullptr)
         {
             current->next = ptr1;
+            // tail already points to the correct last Node.
         }
         else
         {
             current->next = ptr2;
-    
+            tail = other.tail;
             }
 
-
-            
-            
-
-            
+        
         // Advance current to the true end so tail is accurate
-        while (current->next != nullptr)
-        {
-            current = current->next;
-        }
-
+        //while (current->next != nullptr)
+        //{
+        //    current = current->next;
+        //}
+        
         head = dummy.next;
         tail = current;
 
