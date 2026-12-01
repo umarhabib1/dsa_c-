@@ -337,6 +337,8 @@ Node *mergeNodesRecursive(Node *a, Node *b)
         head = mergeNodesRecursive(head, other.head);
         tail = newTail;
 
+        
+
         other.head = nullptr;
         other.tail = nullptr;
     } 
