@@ -124,6 +124,8 @@ public:
         (*newNode).next = (*temp).next;
         (*temp).next = newNode;
 
+        
+
         if ((*newNode).next == NULL)
         {
             tail = newNode;
