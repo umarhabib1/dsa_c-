@@ -128,6 +128,8 @@ public:
 
         if ((*newNode).next == NULL)
         {
+
+            
             tail = newNode;
         }
         
