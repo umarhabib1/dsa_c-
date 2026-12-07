@@ -92,8 +92,12 @@ public:
         {
             temp = (*temp).next;
         }
+        
         temp->next = nullptr;
         delete tail;
+
+
+
         tail = temp;
     }
 
