@@ -101,8 +101,12 @@ public:
         tail = temp;
     }
 
+
     void insert(int val,int position){
+        
         if(position < 0){
+
+
 
 
         
