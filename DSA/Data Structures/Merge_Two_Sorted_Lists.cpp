@@ -369,6 +369,8 @@ int main()
     list1.mergeSortedRecursive(list2);
 
     cout << "Merged List: ";
+
+
     list1.Display();
     list1.Show_Tail_Head();
 
