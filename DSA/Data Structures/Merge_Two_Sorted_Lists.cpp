@@ -34,10 +34,15 @@ public:
         {
             head = tail = newNode; // int a;
             return;                //      int *ptr = new int(12);
+
+            
         }
         else                       // cout << (*ptr) - 2;
         {
             (*newNode).next = head; // int *ptr1 = new int(50);
+
+
+
             head = newNode;         // *ptr1 = 100;
         }                            // cout << *ptr1;
     }
