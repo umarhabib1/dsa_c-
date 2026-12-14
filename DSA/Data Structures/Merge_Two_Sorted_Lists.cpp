@@ -30,6 +30,10 @@ public:
     {
         Node *newNode = new Node(val);
 
+
+
+
+        
         if (head == NULL)
         {
             head = tail = newNode; // int a;
