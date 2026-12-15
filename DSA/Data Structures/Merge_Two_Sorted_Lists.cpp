@@ -1,3 +1,6 @@
+
+
+
 #include <iostream>
 using namespace std;
 
@@ -21,6 +24,10 @@ class list
 
 public:
     list()
+
+
+
+
     {
         head = NULL;
         tail = NULL;
