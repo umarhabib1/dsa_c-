@@ -29,6 +29,12 @@ public:
     };
 };
 
+
+
+
+
+
+
 class list
 {
     Node *head;
