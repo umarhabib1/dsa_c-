@@ -52,6 +52,8 @@ int main() {
             if (_kbhit()) {
                 int key = _getch();
                 if (key == 224) { // Arrow keys prefix
+
+                    
                     key = _getch();
                     if (key == 75 && playerX > 1) playerX--;          // Left arrow
                     else if (key == 77 && playerX < WIDTH - 2) playerX++; // Right arrow
