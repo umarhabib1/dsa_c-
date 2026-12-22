@@ -43,7 +43,7 @@ int main() {
         vector<Asteroid> asteroids;
         playerX = WIDTH / 2;
         score = 0;
-        speedMs = 90;
+        speedMs = 95;
         gameOver = false;
         system("cls");
 
