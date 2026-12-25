@@ -19,11 +19,17 @@ public:
 
 
 
+
+    
     
     Node *next;
 
     Node(int val)
     {
+
+
+
+
 
 
 
