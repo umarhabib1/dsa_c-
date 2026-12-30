@@ -2,28 +2,13 @@
 
 using namespace std;
 
-
-
 class Node
 {
 
 public:
-    
-
-
-
-
-
-
-int data;
+    int data;
 
     Node *next;
-
-
-
-
-
-    
 
     Node(int value)
     {
@@ -32,57 +17,36 @@ int data;
     }
 };
 
-
 int main()
 {
     Node *head = new Node(10);
 
     head->next = new Node(20);
-    
+
     head->next->next = new Node(30);
 
     Node *temp = head;
-
-
 
     while (temp != nullptr)
     {
 
         cout << temp->data << " ";
-        
-        temp = temp->next;
 
+        temp = temp->next;
     }
 
     // Free the allocated memory
 
-
     while (head != nullptr)
-
-
-
-
-
 
     {
 
-        
-        
-         Node *temp = head;  
- 
-        
+        Node *temp = head;
+
         head = head->next;
-        
 
-    
-        
         delete temp;
-        
-    
-    
-    
     }
-
 
     return 0;
 }
