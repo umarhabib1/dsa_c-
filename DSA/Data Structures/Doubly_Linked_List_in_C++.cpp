@@ -36,6 +36,9 @@ class DoublyList{
         }
         
     }
+    void pop_back(){
+        
+    }
     void Display(){
         Node* temp = head;
         while ((*temp).next != nullptr)
