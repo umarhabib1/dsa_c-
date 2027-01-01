@@ -41,16 +41,35 @@ class DoublyList{
     }
     void Display(){
         Node* temp = head;
-        while ((*temp).next != nullptr)
+        while (temp != nullptr)
         {
-            cout<<(*temp).data;
+            cout<<(*temp).data<<" < = > ";
             temp = temp->next;
         }
+        cout<<"NULL"<<endl;
         
+    }
+    void displaybackward() const {
+        Node* temp = tail;
+        cout<<"NULL";
+
+        while (temp != nullptr)
+        {
+            cout<<" < = > "<<(*temp).data;
+
+            temp = temp->previous;
+        }
+
     }
 };
 
 
 int main(){
+    DoublyList list;
+    list.push_front(3);
+    list.push_front(2);
+    list.push_front(1);
+    // list.Display();
+    list.displaybackward();
 
 }
